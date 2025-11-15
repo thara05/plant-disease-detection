@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disease Details</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="result-bg">
+    <div class="result-box">
+        <h2> Disease Details 🌿</h2>
+        <h3 style="color:#8df5a3;">Disease Name: {{ info.name }}</h3>
+        <p><strong>Detected Label:</strong> {{ disease }}</p>
+        <p><strong>Symptoms:</strong> {{ info.symptoms }}</p>
+        <p><strong>Cure:</strong> {{ info.cure }}</p>
+        <p><strong>Prevention:</strong> {{ info.prevention }}</p>
+        <br>
+        <a href="/upload"><button> Back to Upload</button></a>
+    </div>
+</body>
+</html>

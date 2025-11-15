@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Plant Disease Detection - Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="login-bg">
+    <div class="login-box">
+        <h2>PLANT DISEASE DETECTION SYSTEM 🌿</h2>
+       <form action="/upload" method="POST">
+    <input type="text" name="username" placeholder="Enter your name" required><br>
+    <button type="submit">Get Started</button>
+</form>
+
+        </form>
+        {% if error %}
+            <p class="error-msg">{{ error }}</p>
+        {% endif %}
+    </div>
+</body>
+</html>

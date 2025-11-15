@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="result-bg">
+    <div class="result-box">
+        <h2>PREDICTED RESULT 🌿</h2>
+
+        <img src="{{ image_path }}" alt="Uploaded Image" class="result-image"><br><br>
+
+        <h3>Detected Disease: <span>{{ prediction }}</span></h3>
+<a href="{{ url_for('disease_details', disease=prediction|urlencode) }}"><button>View Disease Details</button></a>
+<a href="/upload"><button>Try Another</button></a>
+    </div>   
+</body>
+</html>
